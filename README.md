@@ -1,6 +1,9 @@
 # Cisco Secure Workload → VMware vCenter Integration Guide
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=chandrapati.csw-vcenter-integration&left_text=visitors)
+[![GitHub stars](https://img.shields.io/github/stars/chandrapati/csw-vcenter-integration?style=social)](https://github.com/chandrapati/csw-vcenter-integration/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/chandrapati/csw-vcenter-integration?style=social)](https://github.com/chandrapati/csw-vcenter-integration/network/members)
+[![Last commit](https://img.shields.io/github/last-commit/chandrapati/csw-vcenter-integration)](https://github.com/chandrapati/csw-vcenter-integration/commits/main)
 
 A step-by-step, **beginner-friendly** integration guide for **VMware vCenter Server** + **Cisco Secure Workload (CSW)** — covering **VM inventory identity** (hostname / IP / BIOS UUID) and **vCenter tag & category label import** via the **vSphere REST API**.
 
@@ -110,6 +113,8 @@ Hands-on integration and deployment guides — follow these top to bottom to bui
 | Guide | Description | Best for |
 |-------|-------------|---------|
 | [Agent Installation](https://github.com/chandrapati/CSW-Agent-Installation-Guide) | Deploy CSW agents on Linux / Windows / cloud | Day-1 sensor deployment |
+| [Kubernetes](https://github.com/chandrapati/csw-kubernetes-integration) | K8s connector + DaemonSet: pod/service labels, flow visibility, iptables enforcement, CVE scanning | Container segmentation (EKS/AKS/GKE/upstream) |
+| [OpenShift](https://github.com/chandrapati/csw-openshift-integration) | OpenShift connector + DaemonSet (privileged SCC): project/pod/service labels, flows, iptables enforcement, CVE scanning | Red Hat OpenShift segmentation |
 | [Policy Lifecycle](https://github.com/chandrapati/CSW-Policy-Lifecycle) | Policy discovery → enforcement workflow | Policy management |
 | [vCenter](https://github.com/chandrapati/csw-vcenter-integration) | VMware vCenter VM identity + tag/category label import | Virtualization-driven policy |
 | [ISE / pxGrid](https://github.com/chandrapati/csw-ise-integration) | ISE/pxGrid: user-identity–aware microsegmentation | Identity & Zero Trust |
@@ -118,6 +123,9 @@ Hands-on integration and deployment guides — follow these top to bottom to bui
 | [Infoblox](https://github.com/chandrapati/csw-infoblox-integration) | Infoblox IPAM/DNS extensible-attribute label enrichment | IPAM/DNS-driven policy |
 | [F5 BIG-IP](https://github.com/chandrapati/csw-f5-integration) | F5 virtual-server labels, policy enforcement, IPFIX flow visibility | Load balancer segmentation |
 | [NetScaler ADC](https://github.com/chandrapati/csw-netscaler-integration) | NetScaler LB virtual-server labels + ACL policy enforcement | Load balancer segmentation |
+| [Edge Connector](https://github.com/chandrapati/csw-edge-connector) | Edge appliance: ISE/AD/ServiceNow labels + Syslog/Email/Slack/PagerDuty/Kinesis alerts | Enrichment & alerting |
+| [Ingest Connector](https://github.com/chandrapati/csw-ingest-connector) | Ingest appliance: NetFlow v9 / IPFIX / NSEL / ERSPAN flow ingest | Agentless flow visibility |
+| [Secure Connector](https://github.com/chandrapati/csw-secure-connector) | SaaS reverse-tunnel proxy to private orchestrator APIs (no inbound holes) | SaaS → on-prem reachability |
 | [AWS Connector](https://github.com/chandrapati/csw-aws-connector) | EC2 tag ingestion + VPC flow logs + Security Group enforcement | AWS workloads |
 | [Azure Connector](https://github.com/chandrapati/csw-azure-connector) | Azure VM tag ingestion + VNet flow logs + NSG enforcement | Azure workloads |
 | [GCP Connector](https://github.com/chandrapati/csw-gcp-connector) | GCE label ingestion + VPC flow logs + firewall enforcement | GCP workloads |
